@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"
+    xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+	<h2>User Registration Details</h2>
+ <table border="2">
+	<thead>
+		<tr>
+			<th>Name</th>
+			<th>Mail</th>
+			<th>Password</th>
+			<th>Gendeer</th>
+			<th>Address</th>
+			<th>Married</th>
+			<th>Profession</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr th:object="${userForm}">
+	
+			<td th:text="*{name}"></td>
+			<td th:text="*{email}"></td>
+			<td th:text="*{password}"></td>
+			<td th:text="*{gender}"></td>
+			<td th:text="*{address}"></td>
+			<td th:text="*{married}"></td>
+			<td th:text="*{profession}"></td>
+			
+		</tr>
+	</tbody>
+ </table>
+</body>
+</html>

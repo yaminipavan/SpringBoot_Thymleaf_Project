@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"
+    xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+ <table border="2">
+	<thead>
+		<tr>
+			<th>Count</th>
+			<th>Index</th>
+			<th>Even</th>
+			<th>Odd</th>
+			<th>First</th>
+			<th>Last</th>
+			<th>Student_Id</th>
+			<th>Student_Name</th>
+			<th>Student_Marks</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr th:each="student, userstat : ${students}">
+			<td th:text="${userstat.count}"></td>
+			<td th:text="${userstat.index}"></td>
+			<td th:text="${userstat.even}"></td>
+			<td th:text="${userstat.odd}"></td>
+			<td th:text="${userstat.first}"></td>
+			<td th:text="${userstat.last}"></td>
+			
+			<td th:text="${student.id}"></td>
+			<td th:text="${student.name}"></td>
+			<td th:text="${student.marks}"></td>
+		</tr>
+	</tbody>
+ </table>
+</body>
+</html>
